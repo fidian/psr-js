@@ -1,6 +1,6 @@
 {
     "name": "psr",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "author": "Tyler Akins <fidian@rumkin.com>",
     "description": "Generate random words, names and sentences from weighted phrase structure rules.",
     "homepage": "https://github.com/fidian/psr-js",
