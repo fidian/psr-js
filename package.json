@@ -1,19 +1,16 @@
 {
     "name": "psr",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "author": "Tyler Akins <fidian@rumkin.com>",
-    "description": "Build realistic words and sentences based on a set of rules.",
+    "description": "Generate random words, names and sentences from weighted phrase structure rules.",
     "homepage": "https://github.com/fidian/psr-js",
-    "contributors": [
-        "Tyler Akins <fidian@rumkin.com> (http://rumkin.com)"
-    ],
     "main": "./lib/psr.js",
     "bin": {
-        "psr": "./bin/psr.js"
+        "psr": "bin/psr.js"
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/fidian/psr-js.git"
+        "url": "git+https://github.com/fidian/psr-js.git"
     },
     "keywords": [
         "psr",
@@ -22,22 +19,24 @@
         "rule",
         "grammar"
     ],
-    "dependencies": {
-        "option-parser": "*",
-        "process-files": "*"
-    },
-    "devDependencies": {
-        "fid-umd": "~2.0.0",
-        "jasmine-node": "~2.0.0"
-    },
-    "license": "MIT",
+    "license": "SEE LICENSE IN LICENSE.md",
     "engines": {
-        "node": ">=0.8",
-        "npm": "*"
+        "node": ">=22"
     },
     "scripts": {
-        "test": "jasmine-node lib",
-        "umd": "fid-umd lib/psr.js",
-        "watch": "jasmine-node --autotest lib"
+        "test": "jasmine \"lib/*.spec.js\"",
+        "test:coverage": "c8 --include bin --include lib/psr.js npm test"
+    },
+    "bugs": {
+        "url": "https://github.com/fidian/psr-js/issues"
+    },
+    "files": [
+        "bin/",
+        "examples/",
+        "lib/psr.js"
+    ],
+    "devDependencies": {
+        "c8": "^12.0.0",
+        "jasmine": "^7.1.0"
     }
 }
