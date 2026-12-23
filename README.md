@@ -75,4 +75,4 @@ Values are chosen with `Math.random()`, so do not use the results as passwords o
 
 ## License
 
-MIT with two extra clauses about advertising and acknowledgment. See [LICENSE.md](LICENSE.md).
+[MIT](LICENSE.md)
